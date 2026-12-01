@@ -8,6 +8,6 @@ Currently building [Feature Killer](https://featurekiller.ru/) — a dark factor
 
 🕹 Inventor of Study Game Jams for teenage programmers. Helped young students launch 140+ games.
 
-Creator of [Pressure](https://github.com/Duneholy/pressure), [Planty](https://github.com/Duneholy/planty), [CtrlWheel](https://github.com/Duneholy/ctrl_v4).
+Creator of [Pressure](https://github.com/Duneholy/pressure), [Planty](https://github.com/Duneholy/planty), [CtrlWheel](https://github.com/Duneholy/ctrl_wheel).
 
 [me](https://yurymikhno.ru/) · [projects](https://yurymikhno.ru/projects.html) · [telegram](https://telegram.me/yurymikhno) · [e-mail](mailto:george.mikhno@gmail.com)
