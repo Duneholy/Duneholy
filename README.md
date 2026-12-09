@@ -2,7 +2,7 @@ Yury Mikhno · Product Owner. Gamification & UX Solutions ⚙️
 
 9 years of experience in IT, from startups to corporations. Built products for Sber Education, Alfa-Bank, MKB, and MTS.
 
-Currently building [Feature Killer](https://featurekiller.ru/) — a dark factory for Product Managers and Business Owners.
+Currently building Feature Killer — a dark factory for Product Managers and Business Owners.
 
 🎓 Author of large-scale educational programs: an MSc program for Product Managers at ASU University, an AI Agents course for the Moscow Department of Education and Science, and the Alfa-Future Internship at Alfa-Bank.
 
