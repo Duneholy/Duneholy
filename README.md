@@ -8,6 +8,8 @@ Currently building Feature Killer — a dark factory for Product Managers and Bu
 
 🕹 Inventor of Study Game Jams for teenage programmers. Helped young students launch 140+ games.
 
+🏆 Alfa-Future Internship (Alfa-Bank) placed among the winners at the REFORUM and Intercomm awards. RTS Community won the "Disrupt in EdTech" award at the SEA School of Education awards.
+
 Creator of [Pressure](https://github.com/Duneholy/pressure), [Planty](https://github.com/Duneholy/planty), [CtrlWheel](https://github.com/Duneholy/ctrl_wheel).
 
 [me](https://yurymikhno.ru/) · [projects](https://yurymikhno.ru/projects.html) · [telegram](https://telegram.me/yurymikhno) · [e-mail](mailto:george.mikhno@gmail.com)
